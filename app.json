@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Run Stupid",
+    "slug": "run-stupid",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0a0a",
+    "splash": {
+      "backgroundColor": "#0a0a0a",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.runstupid.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Run Stupid needs your location to track your runs and discover nearby routes.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Run Stupid needs your location to track your runs in the background.",
+        "NSCameraUsageDescription": "Run Stupid needs camera access to upload activity photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0a0a"
+      },
+      "package": "com.runstupid.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "VIBRATE",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Run Stupid to use your location to track runs and discover routes."
+        }
+      ]
+    ],
+    "scheme": "runstupid",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
